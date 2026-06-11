@@ -5,7 +5,7 @@ from datetime import datetime
 # ========== Configuration ==========
 client = OpenAI(
     base_url="https://api.ppio.com/openai",
-    api_key="sk_COjfFam9orT7cxAbdpVwhQEtV8jmF2hdTMoQqvZCpQo"
+    api_key="sk_CHKBY8JgMq0-uBfaWv2u7z5QVuMIcpxn_qFp_z4AcPA"
 )
 
 # ========== System Prompt (the extremely long one above) ==========
